@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SuperNote.Application/SuperNote.Application.csproj" />
+    <Project Path="src/SuperNote.Domain/SuperNote.Domain.csproj" />
+    <Project Path="src/SuperNote.WebApi/SuperNote.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="src/Infrastructure/SuperNote.DataAccess/SuperNote.DataAccess.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SuperNote.Application.Tests/SuperNote.Application.Tests.csproj" />
+    <Project Path="tests/SuperNote.Domain.Tests/SuperNote.Domain.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "PmWAhBpxCY8=",
+  "success": true,
+  "projectFilePath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/src/SuperNote.Domain/SuperNote.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/jpflorentino/.nuget/packages/fluentresults/4.0.0/fluentresults.4.0.0.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/mediatr/15.0.0/mediatr.15.0.0.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.0/microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.0/microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/microsoft.identitymodel.abstractions/8.14.0/microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/microsoft.identitymodel.jsonwebtokens/8.14.0/microsoft.identitymodel.jsonwebtokens.8.14.0.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/microsoft.identitymodel.logging/8.14.0/microsoft.identitymodel.logging.8.14.0.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/microsoft.identitymodel.tokens/8.14.0/microsoft.identitymodel.tokens.8.14.0.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/optional/4.0.0/optional.4.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
