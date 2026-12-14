@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "fQohvSddqJg=",
+  "dgSpecHash": "0epvZoD99MI=",
   "success": true,
-  "projectFilePath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/src/SuperNote.WebApi/SuperNote.WebApi.csproj",
+  "projectFilePath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/src/SuperNote.WebApi/SuperNote.WebApi.csproj",
   "expectedPackageFiles": [
     "/Users/jpflorentino/.nuget/packages/fastendpoints/9.0.0/fastendpoints.9.0.0.nupkg.sha512",
     "/Users/jpflorentino/.nuget/packages/fastendpoints.attributes/9.0.0/fastendpoints.attributes.9.0.0.nupkg.sha512",
@@ -41,7 +41,10 @@
     "/Users/jpflorentino/.nuget/packages/nswag.generation/14.7.1/nswag.generation.14.7.1.nupkg.sha512",
     "/Users/jpflorentino/.nuget/packages/nswag.generation.aspnetcore/14.7.1/nswag.generation.aspnetcore.14.7.1.nupkg.sha512",
     "/Users/jpflorentino/.nuget/packages/optional/4.0.0/optional.4.0.0.nupkg.sha512",
-    "/Users/jpflorentino/.nuget/packages/yamldotnet/16.3.0/yamldotnet.16.3.0.nupkg.sha512"
+    "/Users/jpflorentino/.nuget/packages/yamldotnet/16.3.0/yamldotnet.16.3.0.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/microsoft.netcore.app.ref/10.0.16/microsoft.netcore.app.ref.10.0.16.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.16/microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512",
+    "/Users/jpflorentino/.nuget/packages/microsoft.netcore.app.host.osx-arm64/10.0.16/microsoft.netcore.app.host.osx-arm64.10.0.16.nupkg.sha512"
   ],
   "logs": []
 }

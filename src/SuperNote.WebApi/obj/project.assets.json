@@ -1392,11 +1392,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/src/SuperNote.WebApi/SuperNote.WebApi.csproj",
+      "projectUniqueName": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/src/SuperNote.WebApi/SuperNote.WebApi.csproj",
       "projectName": "SuperNote.WebApi",
-      "projectPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/src/SuperNote.WebApi/SuperNote.WebApi.csproj",
+      "projectPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/src/SuperNote.WebApi/SuperNote.WebApi.csproj",
       "packagesPath": "/Users/jpflorentino/.nuget/packages/",
-      "outputPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/src/SuperNote.WebApi/obj/",
+      "outputPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/src/SuperNote.WebApi/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/jpflorentino/.nuget/NuGet/NuGet.Config"
@@ -1412,11 +1412,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/src/Infrastructure/SuperNote.DataAccess/SuperNote.DataAccess.csproj": {
-              "projectPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/src/Infrastructure/SuperNote.DataAccess/SuperNote.DataAccess.csproj"
+            "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/src/Infrastructure/SuperNote.DataAccess/SuperNote.DataAccess.csproj": {
+              "projectPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/src/Infrastructure/SuperNote.DataAccess/SuperNote.DataAccess.csproj"
             },
-            "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/src/SuperNote.Application/SuperNote.Application.csproj": {
-              "projectPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/src/SuperNote.Application/SuperNote.Application.csproj"
+            "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/src/SuperNote.Application/SuperNote.Application.csproj": {
+              "projectPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/src/SuperNote.Application/SuperNote.Application.csproj"
             }
           }
         }
@@ -1431,7 +1431,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.400"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net10.0": {
@@ -1462,6 +1462,20 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[10.0.16, 10.0.16]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.osx-arm64",
+            "version": "[10.0.16, 10.0.16]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[10.0.16, 10.0.16]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.AspNetCore.App": {
             "privateAssets": "none"
@@ -1470,7 +1484,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/Users/jpflorentino/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/Users/jpflorentino/.dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/tests/SuperNote.Application.Tests/SuperNote.Application.Tests.csproj": {}
+    "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/tests/SuperNote.Application.Tests/SuperNote.Application.Tests.csproj": {}
   },
   "projects": {
-    "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/tests/SuperNote.Application.Tests/SuperNote.Application.Tests.csproj": {
+    "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/tests/SuperNote.Application.Tests/SuperNote.Application.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/tests/SuperNote.Application.Tests/SuperNote.Application.Tests.csproj",
+        "projectUniqueName": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/tests/SuperNote.Application.Tests/SuperNote.Application.Tests.csproj",
         "projectName": "SuperNote.Application.Tests",
-        "projectPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/tests/SuperNote.Application.Tests/SuperNote.Application.Tests.csproj",
+        "projectPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/tests/SuperNote.Application.Tests/SuperNote.Application.Tests.csproj",
         "packagesPath": "/Users/jpflorentino/.nuget/packages/",
-        "outputPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note/tests/SuperNote.Application.Tests/obj/",
+        "outputPath": "/Users/jpflorentino/Documents/Projetos/Learn/Super-note-clean-architecture-POC/tests/SuperNote.Application.Tests/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/jpflorentino/.nuget/NuGet/NuGet.Config"
@@ -39,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -56,12 +56,22 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[10.0.16, 10.0.16]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[10.0.16, 10.0.16]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/Users/jpflorentino/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/Users/jpflorentino/.dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
