@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SuperNote.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc07e03fa33f7e4f9694ab0fa6823bb24adc0f77")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eadb6748c537ee360022d1a9da8c9325acff7a1e")]
 [assembly: System.Reflection.AssemblyProductAttribute("SuperNote.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SuperNote.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
